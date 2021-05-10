@@ -39,11 +39,13 @@
 >   * 대출 여부의 경우 1 또는 0 이므로 %d를 이용한다.
 > ![CRUD_Create](/cys01/OSSL_group18/blob/main/screenshots/CRUD_Create.png)
 
+
 > readBooks() - *담당자 : 최윤성 (2021.05.08)*
 > * 구조체에 저장된 정보를 출력하는 함수이다.
 > * 구조체로부터 책 이름, 저자, 장르, 대출 날짜, 대출 여부의 순서대로 데이터를 출력한다.
 > * 단, deleteBooks함수를 통해 대출 여부의 값이 -1이 된 경우, 삭제된 것으로 판단하여 조회하지 않는다.
 > ![CRUD_Read](/cys01/OSSL_group18/blob/main/screenshots/CRUD_Read.png)
+
 
 > updateBooks() - *담당자 : 신지수 (2021.05.07)*
 > * 구조체에 저장된 정보를 수정하는 함수이다. 
@@ -52,6 +54,7 @@
 >   * 대출날짜의 같은 경우도 숫자들을 문자열로 받아낸다.
 >   * 대출 여부의 경우 1 또는 0 이므로 %d를 이용한다.
 > ![CRUD_Update](/cys01/OSSL_group18/blob/main/screenshots/CRUD_Update.png)
+
 
 > deleteBooks() - *담당자 : 신지수 (2021.05.07)*
 > * 구조체에 저장한 내용을 삭제하는 함수로 실행하기전에 여부를 물어본다.
