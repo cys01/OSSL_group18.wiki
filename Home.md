@@ -77,17 +77,23 @@
 
 
 > searchName() - *담당자 : 신지수 (2021.05.16)*
-> * TODO
+> * string.h 에 포함된 strstr 함수를 이용해서 구조체에 저장된 제목 문자열 속 찾고자 하는 문자열을 찾는다.
+> * 만약 문자열을 찾으면 foundNmame에 저장하고 값을 확인하여 찾았는지를 확인한다.
+> * 값을 찾았을 경우 해당 구조체 배열에 저장된 책의 이름, 장르, 저자, 대출 날짜와 대출 여부를 출력한다. 
 > ![CRUD_name](/cys01/OSSL_group18/blob/main/screenshots/CRUD_name.png)
 
 
 > searchAuthor() - *담당자 : 신지수 (2021.05.16)*
-> * TODO
+> * string.h 에 포함된 strstr 함수를 이용해서 장르 구조체에 저장된 문자열 속 찾고자 하는 문자열을 찾는다.
+> * 만약 문자열을 찾으면 foundNmame에 저장하고 값을 확인하여 찾았는지를 확인한다.
+> * 값을 찾았을 경우 해당 구조체 배열에 저장된 책의 이름, 장르, 저자, 대출 날짜와 대출 여부를 출력한다. 
 > ![CRUD_author](/cys01/OSSL_group18/blob/main/screenshots/CRUD_auth.png)
 
 
 > searchGenre() - *담당자 : 신지수 (2021.05.16)*
-> * TODO
+> * string.h 에 포함된 strstr 함수를 이용해서 구조체에 저장된 제목 문자열 속 찾고자 하는 문자열을 찾는다.
+> * 만약 문자열을 찾으면 foundNmame에 저장하고 값을 확인하여 찾았는지를 확인한다.
+> * 값을 찾았을 경우 해당 구조체 배열에 저장된 책의 이름, 장르, 저자, 대출 날짜와 대출 여부를 출력한다.
 > ![CRUD_genre](/cys01/OSSL_group18/blob/main/screenshots/CRUD_genre.png)
 
 
