@@ -27,7 +27,7 @@
 >> * auth(문자열) : 책의 저자를 저장합니다.
 >> * genre(문자열) : 책의 장르를 저장합니다.
 >> * borrDate(문자열) : 책을 빌린 날짜를 저장합니다. 책이 대출 중이 아닌 경우에는 00000000의 값을 가집니다. 이를 통해 연체 여부를 확인할 수 있습니다.
->> * borrAble(정수형) : 책이 대출 중인지를 확인합니다. 0인 경우 대출 가능하고, 1인 경우 누군가 대출했음을 의미합니다. -1인 경우 삭제된 데이터를 의미합니다.
+>> * borrAble(정수형) : 책이 대출 중인지를 확인합니다. 1인 경우 대출 가능하고, 0인 경우 누군가 대출했음을 의미합니다. -1인 경우 삭제된 데이터를 의미합니다.
 
 3. 함수 설명
 ------------
@@ -60,3 +60,47 @@
 > * 구조체에 저장한 내용을 삭제하는 함수로 실행하기전에 여부를 물어본다.
 > * 삭제여부가 정해지면 구조체에 저장된 값 중 대출 여부의 값을 가져와 -1로 바꾼다. 
 > ![CRUD_Delete](/cys01/OSSL_group18/blob/main/screenshots/CRUD_Delete.png)
+> ![CRUD_Delete_result](/cys01/OSSL_group18/blob/main/screenshots/CRUD_Delete_result.png)
+
+
+> saveBooks() - *담당자 : 최윤성 (2021.05.14)*
+> * 구조체에 저장된 데이터 중 대출 여부가 -1(삭제됨)이 아닌 값을 txt 텍스트 파일에 저장한다.
+> * 텍스트 파일에는 name(문자열)`;`auth(문자열)`;`genre(문자열)`;`borrDate(문자열)`;`borrAble(정수형)의 포맷으로 저장된다.
+> ![CRUD_Save](/cys01/OSSL_group18/blob/main/screenshots/CRUD_Save.png)
+
+
+> loadBooks() - *담당자 : 최윤성 (2021.05.14)*
+> * txt 텍스트 파일로부터 name(문자열)`;`auth(문자열)`;`genre(문자열)`;`borrDate(문자열)`;`borrAble(정수형)의 포맷으로 데이터를 읽는다.
+> * name, auth, genre, borrDate 데이터는 구분문자인 `;`가 나오기 전까지의 모든 값들을 입력받고, %*c로 `;`를 제거하면서 차례로 다음 값들을 읽어 들인다.
+> * 예외적으로 정수형인 borrAble만 `%d`으로 입력 받는다.
+> ![CRUD_Load](/cys01/OSSL_group18/blob/main/screenshots/CRUD_Load.png)
+
+
+> searchName() - *담당자 : 신지수 (2021.05.16)*
+> * TODO
+> ![CRUD_name](/cys01/OSSL_group18/blob/main/screenshots/CRUD_name.png)
+
+
+> searchAuthor() - *담당자 : 신지수 (2021.05.16)*
+> * TODO
+> ![CRUD_author](/cys01/OSSL_group18/blob/main/screenshots/CRUD_auth.png)
+
+
+> searchGenre() - *담당자 : 신지수 (2021.05.16)*
+> * TODO
+> ![CRUD_genre](/cys01/OSSL_group18/blob/main/screenshots/CRUD_genre.png)
+
+
+> searchBorrow() - *담당자 : 최윤성 (2021.05.15)*
+> * 대출 가능 여부가 "대출 가능"인 항목만을 필터링하여 출력한다.
+> * borrAble의 값이 1인 경우 대출 가능이므로, 이 경우에만 데이터를 출력하되 처음 출력 시에는 목차와 함께 출력한다.
+> * 하나도 찾지 못한 경우 "대출 가능한 도서를 찾을 수 없습니다..."라는 문구를 출력한다.
+> ![CRUD_borrow](/cys01/OSSL_group18/blob/main/screenshots/CRUD_borrow.png)
+
+
+> searchOverdue() - *담당자 : 최윤성 (2021.05.15)*
+> * 현재 날짜가 대출 날짜로부터 7일 이상 지난 경우, 즉 6일 내로 반납되지 못한 도서 목록들을 출력한다.
+> * 현재 대출일로부터 6일이 지난 날짜와 현재 날짜를 비교하여 현재 날짜가 더 뒤에 있는 경우 연체로 취급하여 출력한다.
+> * 현재 날짜가 임의의 한 도서의 대출 날짜보다도 앞에 있는 경우, "현재 날짜가 대출 날짜보다 이전에 있습니다!"라는 문구를 출력한다. (시간 부합 오류)
+> * 연체된 도서를 하나도 찾지 못한 경우 "연체된 도서를 찾을 수 없습니다..."라는 문구를 출력한다.
+> ![CRUD_overdue](/cys01/OSSL_group18/blob/main/screenshots/CRUD_overdue.png)
