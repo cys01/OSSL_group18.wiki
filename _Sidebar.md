@@ -9,6 +9,6 @@
 **3. [기능](https://github.com/cys01/OSSL_group18/wiki/기능)**
 
 **4. 프로젝트를 마치며**
-1. [역할 구성]
-2. [협업 일지]
-3. [제언]
+1. [역할 구성](https://github.com/cys01/OSSL_group18/wiki/역할-구성)
+2. [협업 일지](https://github.com/cys01/OSSL_group18/wiki/협업-일지)
+3. [제언](https://github.com/cys01/OSSL_group18/wiki/제언)
