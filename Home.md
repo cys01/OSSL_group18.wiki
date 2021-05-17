@@ -1,4 +1,4 @@
-&nbsp;&nbsp;&nbsp;도서관리 프로그램 제작        <!--- nbsp; is white space for indentation -->
+&nbsp;&nbsp;&nbsp;도서관리 프로그램 설계        <!--- nbsp; is white space for indentation -->
 ===========================
 <p align="center"><img src = "https://cdn.pixabay.com/photo/2018/04/25/08/41/books-3348990__340.jpg" /></p></br>
 
