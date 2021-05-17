@@ -6,7 +6,7 @@
 
 ## &nbsp;&nbsp;목차
 > 
-> **0. [Home](https://github.com/cys01/OSSL_group18/wiki)**
+> **0. [Home](https://github.com/cys01/OSSL_group18/wiki/Home)**
 > 
 > **1. [프로그램에 대하여](https://github.com/cys01/OSSL_group18/wiki/프로그램에-대하여)**
 >
